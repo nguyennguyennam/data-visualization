@@ -1,0 +1,42 @@
+Country Name,Country Code,Series Name,Series Code,2004 [YR2004],2020 [YR2020]
+Viet Nam,VNM,People using at least basic drinking water services (% of population),SH.H2O.BASW.ZS,83.9749964118067,96.6670224746456
+Viet Nam,VNM,"People using at least basic drinking water services, rural (% of rural population)",SH.H2O.BASW.RU.ZS,79.7377968202998,95.3799631127256
+Viet Nam,VNM,"People using at least basic drinking water services, urban (% of urban population)",SH.H2O.BASW.UR.ZS,95.6175784639039,98.8268212255212
+Viet Nam,VNM,People using safely managed drinking water services (% of population),SH.H2O.SMDW.ZS,47.8963134909468,56.7303498221906
+Viet Nam,VNM,"People using safely managed drinking water services, rural (% of rural population)",SH.H2O.SMDW.RU.ZS,38.4408137908324,45.5107210831706
+Viet Nam,VNM,"People using safely managed drinking water services, urban (% of urban population)",SH.H2O.SMDW.UR.ZS,73.8772389553555,75.5579275757868
+Viet Nam,VNM,People using at least basic sanitation services (% of population),SH.STA.BASS.ZS,57.5360831029729,88.4951079600396
+Viet Nam,VNM,"People using at least basic sanitation services, urban (% of urban population)",SH.STA.BASS.UR.ZS,82.4066729874871,96.2705104504885
+Viet Nam,VNM,"People using safely managed sanitation services, rural (% of rural population)",SH.STA.SMSS.RU.ZS,32.6354676802794,43.9809816980125
+Viet Nam,VNM,People using safely managed sanitation services (% of population),SH.STA.SMSS.ZS,34.5604674160811,42.765605961249
+Viet Nam,VNM,"People using safely managed sanitation services, urban (% of urban population)",SH.STA.SMSS.UR.ZS,39.849801853724,40.7260893488035
+Viet Nam,VNM,"People using at least basic sanitation services, rural (% of rural population)",SH.STA.BASS.RU.ZS,48.4846794688403,83.8616292963171
+Cambodia,KHM,People using at least basic drinking water services (% of population),SH.H2O.BASW.ZS,58.53308870878,76.2531074222297
+Cambodia,KHM,"People using at least basic drinking water services, rural (% of rural population)",SH.H2O.BASW.RU.ZS,52.7649730678743,71.0356281926965
+Cambodia,KHM,"People using at least basic drinking water services, urban (% of urban population)",SH.H2O.BASW.UR.ZS,83.0358477692932,92.566982245678
+Cambodia,KHM,People using safely managed drinking water services (% of population),SH.H2O.SMDW.ZS,18.8939771301115,27.903766635715
+Cambodia,KHM,"People using safely managed drinking water services, rural (% of rural population)",SH.H2O.SMDW.RU.ZS,12.071299925192,18.7789959813677
+Cambodia,KHM,"People using safely managed drinking water services, urban (% of urban population)",SH.H2O.SMDW.UR.ZS,47.8764797501582,56.4348653486799
+Cambodia,KHM,People using at least basic sanitation services (% of population),SH.STA.BASS.ZS,19.9778491724546,70.249097797564
+Cambodia,KHM,"People using at least basic sanitation services, urban (% of urban population)",SH.STA.BASS.UR.ZS,61.5767712296371,90.0229606227199
+Cambodia,KHM,"People using safely managed sanitation services, rural (% of rural population)",SH.STA.SMSS.RU.ZS,7.408542828304,30.5754172361427
+Cambodia,KHM,People using safely managed sanitation services (% of population),SH.STA.SMSS.ZS,11.9800183171576,33.6428089117546
+Cambodia,KHM,"People using safely managed sanitation services, urban (% of urban population)",SH.STA.SMSS.UR.ZS,31.3994920118735,43.233848337769
+Cambodia,KHM,"People using at least basic sanitation services, rural (% of rural population)",SH.STA.BASS.RU.ZS,10.185181536123,63.9250509689193
+Lao PDR,LAO,People using at least basic drinking water services (% of population),SH.H2O.BASW.ZS,55.5286060568114,85.2197393366705
+Lao PDR,LAO,"People using at least basic drinking water services, rural (% of rural population)",SH.H2O.BASW.RU.ZS,46.5472099439499,78.4729594216113
+Lao PDR,LAO,"People using at least basic drinking water services, urban (% of urban population)",SH.H2O.BASW.UR.ZS,80.7724758215204,97.0642622219252
+Lao PDR,LAO,People using safely managed drinking water services (% of population),SH.H2O.SMDW.ZS,11.1238516656784,17.6819038152423
+Lao PDR,LAO,"People using safely managed drinking water services, rural (% of rural population)",SH.H2O.SMDW.RU.ZS,7.04557839937876,12.3813590898693
+Lao PDR,LAO,"People using safely managed drinking water services, urban (% of urban population)",SH.H2O.SMDW.UR.ZS,22.5865928324346,26.987436862545
+Lao PDR,LAO,People using at least basic sanitation services (% of population),SH.STA.BASS.ZS,40.293351312739,79.1354396150758
+Lao PDR,LAO,"People using at least basic sanitation services, urban (% of urban population)",SH.STA.BASS.UR.ZS,73.1149352990616,97.6412868717589
+Lao PDR,LAO,"People using safely managed sanitation services, rural (% of rural population)",SH.STA.SMSS.RU.ZS,24.9331850570283,59.798527376814
+Lao PDR,LAO,People using safely managed sanitation services (% of population),SH.STA.SMSS.ZS,31.4316103089111,61.0814182576596
+Lao PDR,LAO,"People using safely managed sanitation services, urban (% of urban population)",SH.STA.SMSS.UR.ZS,49.6966340242069,63.3336433009871
+Lao PDR,LAO,"People using at least basic sanitation services, rural (% of rural population)",SH.STA.BASS.RU.ZS,28.6159181440829,68.5942870952361
+,,,,,
+,,,,,
+,,,,,
+Data from database: World Development Indicators,,,,,
+Last Updated: 01/28/2025,,,,,
